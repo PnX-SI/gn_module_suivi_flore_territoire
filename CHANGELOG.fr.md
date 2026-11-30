@@ -8,11 +8,19 @@ et ce projet adhère à [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Inédit]
 
+#### 🚀 Ajouts
 
-### 🐛 Corrigé
+### 🐛 Corrections
 
+- Corrige les warnings sur les versions python
 - Correction des noms d'attributs erronnés dans la classe gérant les droits des visites.
 
+
+### 🔄 Changements
+
+- Mise à jour de la LICENCE dans pyproject.toml
+- Ajout du champ multiSelect dans pnx-observers
+- Changement des noms de modèles camel case vers les noms underscore
 
 ## [1.2.0] - 2024-08-20
 

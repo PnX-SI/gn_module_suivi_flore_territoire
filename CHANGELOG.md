@@ -7,10 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unpublished]
 
-### Fixed
+#### 🚀 Added
 
+### 🐛 Fixed
+
+- Fix python version warnings
 - Fixed misspelled attributes in the class that manages visitats rights.
 
+### 🔄 Changed
+
+- Update LICENCE declaration in pyproject.toml
+- Adding the new multiSelect parameters to pnx-observers and setting it to true to keep the multi observers input behaviour
+- Update camel cased model names to underscored names
 
 ## [1.2.0] - 2024-08-20
 
