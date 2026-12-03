@@ -5,16 +5,20 @@ Toutes les modifications notables apportées à ce projet seront documentées da
 Le format est basé sur [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 et ce projet adhère à [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-
 ## [Inédit]
 
 #### 🚀 Ajouts
 
 ### 🐛 Corrections
 
+### 🔄 Changements
+
+## [1.3.0] - 2026-12-03
+
+### 🐛 Corrections
+
 - Corrige les warnings sur les versions python
 - Correction des noms d'attributs erronnés dans la classe gérant les droits des visites.
-
 
 ### 🔄 Changements
 
